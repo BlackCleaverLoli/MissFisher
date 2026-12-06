@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "plugin": {
     "name": "MissFisher",
-    "version": "2.5.3.1",
+    "version": "2.5.3.2",
     "apiLevel": 15,
     "changelogSummary": [
-      "优化：依赖，更新工具依赖。"
+      "修复：自动，食物刷新在空闲阶段卡住抛竿。"
     ]
   },
   "resource": {
@@ -14,7 +14,7 @@
     "presetStamp": "11-18-2218",
     "summary": "已补完：7.5鱼皇（不确保钓法完全正确）、7.5鱼王、7.5海钓、所有宇宙探索任务。",
     "discordSummary": "优化目标流程的长吻帆蜥鱼。",
-    "updatedAt": "2026-12-03T15:11:19+08:00"
+    "updatedAt": "2026-12-07T00:52:10+08:00"
   },
   "links": {
     "repo": "https://github.com/BlackCleaverLoli/MissFisher",
